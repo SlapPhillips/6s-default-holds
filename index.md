@@ -16,12 +16,12 @@ If neither of these conditions are met, then we do NOT push, we simply hold our 
 
 ## [cp_process](/process.md)
 
-[![cp_process_f12](/process/Menu_photos_cp_process_final.png)](/cp_process.md)
+[![cp_process_f12](/process/Menu_photos_cp_process_final.png)](/process.md)
 
 ## [cp_shakewater](/snakewater.md)
 
-[![cp_snakewater_final1](/snakewater/Menu_photos_cp_snakewater_final1.png)](/cp_snakewater.md)
+[![cp_snakewater_final1](/snakewater/Menu_photos_cp_snakewater_final1.png)](/snakewater.md)
 
 ## [koth_bagel](/bagel.md)
 
-[![koth_bagel_rc12](/bagel/Menu_photos_koth_bagel_rc12.png)](/koth_bagel.md)
+[![koth_bagel_rc12](/bagel/Menu_photos_koth_bagel_rc12.png)](/bagel.md)
