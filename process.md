@@ -1,37 +1,42 @@
 # cp_process
 
+### Callouts
+![Callouts](/process/cp_process_v5.0.jpg)
+
 ### Holding our Last
 
-| Ad          |
+| Standard / Ad          |
 | ----------- | ----------- |
 | ![Last Ad](/process/pro1-1.jpg) |
-| Disad       |
+| Safe / Disad       |
 | ----------- |
 | ![Last Disad](/process/pro1-2.jpg)|
 
 ### Holding our Second
 
-| Ad          |
+| Standard / Ad          |
 | ----------- | ----------- |
 | ![Second Ad](/process/pro2-1.jpg) |
-| Disad       |
+| Safe / Disad       |
 | ----------- |
 | ![Second Disad](/process/pro2-2.jpg)|
 
 ### Holding Mid
 
-| Ad          |
+| Standard / Ad          |
 | ----------- | ----------- |
 | ![Mid Ad](/process/pro3-1.jpg) |
-| Disad       |
+| Safe / Disad       |
 | ----------- |
 | ![Mid Disad](/process/pro3-2.jpg)|
 
 ### Holding their Second
 
-| Ad          |
+Not shown: At some point we will take lobby. Make sure someone (probably a flank player, most likely fscout) is watching 1 and 2 or our entire combo is getting clipped.
+
+| Standard / Ad          |
 | ----------- | ----------- |
 | ![OtherSecond Ad](/process/pro4-1.jpg) |
-| Disad       |
+| Safe / Disad       |
 | ----------- |
 | ![OtherSecond Disad](/process/pro4-2.jpg)|
