@@ -7,10 +7,10 @@
 
 | Standard / Ad          |
 | ----------- | ----------- |
-| ![Last Ad](/snakewater/1-1.jpg) |
+| ![Last Ad](/snakewater/1-1.png) |
 | Safe / Disad       |
 | ----------- |
-| ![Last Disad](/snakewater/1-2.jpg)|
+| ![Last Disad](/snakewater/1-2.png)|
 
 ### Holding our Second
 
@@ -18,25 +18,25 @@ We NEED to be able to swap between sides based on where we spot combo. Demo need
 
 | Standard / Ad - OPTION 1 - Saw Side    |
 | ----------- | ----------- |
-| ![Second Ad](/snakewater/2-1.jpg) |
+| ![Second Ad](/snakewater/2-1.png) |
 | Standard / Ad - OPTION 2 - Yard Side    |
 | ----------- | ----------- |
-| ![Second Ad](/snakewater/2-2.jpg) |
+| ![Second Ad](/snakewater/2-2.png) |
 | Safe / Disad       |
 | ----------- |
-| ![Second Disad](/snakewater/2-3.jpg) |
+| ![Second Disad](/snakewater/2-3.png) |
 
 ### Holding Mid
 
 | Standard / Ad          |
 | ----------- | ----------- |
-| ![Mid Ad](/snakewater/3-1.jpg) |
+| ![Mid Ad](/snakewater/3-1.png) |
 | Safe / Disad - OPTION 1 - Leaving Saw   |
 | ----------- |
-| ![Mid Disad](/snakewater/3-2.jpg) |
+| ![Mid Disad](/snakewater/3-2.png) |
 | Safe / Disad - OPTION 2 - Leaving Kitchen   |
 | ----------- |
-| ![Mid Disad](/snakewater/3-3.jpg) |
+| ![Mid Disad](/snakewater/3-3.png) |
 
 ### Holding their Second
 
@@ -44,7 +44,7 @@ At some point we will have to take lobby. It is often safest to do this through 
 
 | Standard / Ad          |
 | ----------- | ----------- |
-| ![OtherSecond Ad](/snakewater/4-1.jpg) |
+| ![OtherSecond Ad](/snakewater/4-1.png) |
 | Safe / Disad       |
 | ----------- |
-| ![OtherSecond Disad](/snakewater/4-2.jpg)|
+| ![OtherSecond Disad](/snakewater/4-2.png)|
