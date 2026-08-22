@@ -12,7 +12,7 @@
 }
 
 /* Override theme defaults */
-$base-font-family: tf2Secondary;
+$base-font-family: 'tf2Secondary';
 $brand-color: orange;
 
 /* load _sass/minima.scss */
@@ -20,7 +20,7 @@ $brand-color: orange;
 
 /* Put any custom CSS here */
 
-* {
+body {
   font-family: 'tf2Secondary';
 }
 
