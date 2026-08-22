@@ -1,0 +1,40 @@
+---
+---
+
+@font-face {
+    font-family: 'tf2Build';
+    src: url("../fonts/tf2build.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: 'tf2Secondary';
+    src: url("../fonts/tf2secondary.ttf") format("truetype");
+}
+
+/* Override theme defaults */
+$base-font-family: tf2Secondary;
+$brand-color: orange;
+
+/* load _sass/minima.scss */
+@import "minima";
+
+/* Put any custom CSS here */
+
+* {
+  font-family: 'tf2Secondary';
+}
+
+h1 {
+  font-family: 'tf2Build';
+  color: #f08149;
+}
+
+h2 {
+  font-family: 'tf2Build';
+  color: #f08149;
+}
+
+h3 {
+  font-family: 'tf2Build';
+  color: #f08149;
+}
