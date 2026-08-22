@@ -7,28 +7,28 @@
 
 | Standard / Ad          |
 | ----------- | ----------- |
-| [![Last Ad](/process/pro1-1.jpg)](/process/pro1-1.jpg) |
+| [![Last Ad](/process/pro1-1.jpg)](https://raw.githubusercontent.com/SlapPhillips/6s-default-holds/refs/heads/main/process/pro1-1.jpg) |
 | Safe / Disad       |
 | ----------- |
-| [![Last Disad](/process/pro1-2.jpg)](/process/pro1-2.jpg)|
+| [![Last Disad](/process/pro1-2.jpg)](https://raw.githubusercontent.com/SlapPhillips/6s-default-holds/refs/heads/main/process/pro1-2.jpg)|
 
 ### Holding our Second
 
 | Standard / Ad          |
 | ----------- | ----------- |
-| [![Second Ad](/process/pro2-1.jpg)](/process/pro2-1.jpg) |
+| [![Second Ad](/process/pro2-1.jpg)](https://raw.githubusercontent.com/SlapPhillips/6s-default-holds/refs/heads/main/process/pro2-1.jpg) |
 | Safe / Disad       |
 | ----------- |
-| [![Second Disad](/process/pro2-2.jpg)](/process/pro2-2.jpg)|
+| [![Second Disad](/process/pro2-2.jpg)](https://raw.githubusercontent.com/SlapPhillips/6s-default-holds/refs/heads/main/process/pro2-2.jpg)|
 
 ### Holding Mid
 
 | Standard / Ad          |
 | ----------- | ----------- |
-| [![Mid Ad](/process/pro3-1.jpg)](/process/pro3-1.jpg) |
+| [![Mid Ad](/process/pro3-1.jpg)](https://raw.githubusercontent.com/SlapPhillips/6s-default-holds/refs/heads/main/process/pro3-1.jpg) |
 | Safe / Disad       |
 | ----------- |
-| [![Mid Disad](/process/pro3-2.jpg)](/process/pro3-2.jpg)|
+| [![Mid Disad](/process/pro3-2.jpg)](https://raw.githubusercontent.com/SlapPhillips/6s-default-holds/refs/heads/main/process/pro3-2.jpg)|
 
 ### Holding their Second
 
@@ -36,7 +36,7 @@ Not shown: At some point we will take lobby. Make sure someone (probably a flank
 
 | Standard / Ad          |
 | ----------- | ----------- |
-| [![OtherSecond Ad](/process/pro4-1.jpg)](/process/pro4-1.jpg) |
+| [![OtherSecond Ad](/process/pro4-1.jpg)](https://raw.githubusercontent.com/SlapPhillips/6s-default-holds/refs/heads/main/process/pro4-1.jpg) |
 | Safe / Disad       |
 | ----------- |
-| [![OtherSecond Disad](/process/pro4-2.jpg)](/process/pro4-2.jpg)|
+| [![OtherSecond Disad](/process/pro4-2.jpg)](https://raw.githubusercontent.com/SlapPhillips/6s-default-holds/refs/heads/main/process/pro4-2.jpg)|
