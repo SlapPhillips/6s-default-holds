@@ -1,4 +1,4 @@
-# SIXES DEFAULT HOLDS
+# INDEX
 
 Note that these are approximate and non-exhaustive. Demo and med are the most critical while soldiers and flank scout are the most flexible all around; if the soldiers' positions are not marked then they are interchangeable. 
 
