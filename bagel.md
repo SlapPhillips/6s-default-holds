@@ -11,7 +11,7 @@ We may not always be this passive and certainly fighting will mess this structur
 
 ### Forward Hold
 
-This shows a fairly standard kind of forward hold. Demo's traps should primarily cover the left area but yur explosives can rotate to meet the enemy team on whatever side they commit to entering and smash them.
+This shows a fairly standard kind of forward hold. Demo's traps should primarily cover the left area but your explosives can rotate to meet the enemy team on whatever side they commit to entering and smash them.
 
 [![Forward](/bagel/2.jpg)](https://raw.githubusercontent.com/SlapPhillips/6s-default-holds/refs/heads/main/bagel/2.jpg)
 
